@@ -21,15 +21,15 @@ export default defineConfig({
   },
   fonts: [
     {
-      provider: fontProviders.google(),
       name: "Alata",
+      provider: fontProviders.google(),
       cssVariable: "--font-alata",
       weights: [400],
       styles: ["normal"],
     },
     {
-      provider: fontProviders.google(),
       name: "Josefin Sans",
+      provider: fontProviders.google(),
       cssVariable: "--font-josefinsans",
       weights: [400, 700],
       styles: ["normal"],
